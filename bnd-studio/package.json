@@ -1,0 +1,41 @@
+{
+  "name": "bnd-studio-foundation",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Stage 4 local foundation prototype for BND.STUDIO",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "predev": "npm run tokens:build",
+    "dev": "next dev",
+    "prebuild": "npm run tokens:build",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "tokens:build": "node scripts/generate-tokens.mjs",
+    "test": "vitest run",
+    "test:e2e": "playwright test src/tests/e2e",
+    "test:visual": "playwright test src/tests/visual",
+    "visual:overlay": "node scripts/create-visual-overlay.mjs",
+    "source:check": "node scripts/source-foundation-check.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.11",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@types/node": "26.1.1",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "eslint": "10.7.0",
+    "eslint-config-next": "16.2.10",
+    "sass": "1.101.3",
+    "sharp": "0.34.1",
+    "typescript": "7.0.2",
+    "vitest": "4.1.10"
+  }
+}

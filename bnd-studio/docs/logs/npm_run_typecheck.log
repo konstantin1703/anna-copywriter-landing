@@ -1,0 +1,588 @@
+
+> bnd-studio-foundation@0.4.0 typecheck
+> tsc --noEmit
+
+next.config.ts(1,33): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+playwright.config.ts(1,39): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+playwright.config.ts(30,27): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/app/fixtures/octagonal-core/page.tsx(2,20): error TS2307: Cannot find module './fixture.module.scss' or its corresponding type declarations.
+src/app/fixtures/octagonal-core/page.tsx(6,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/fixtures/octagonal-core/page.tsx(7,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/fixtures/octagonal-core/page.tsx(7,101): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/fixtures/octagonal-core/page.tsx(8,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/fixtures/octagonal-core/page.tsx(8,105): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/fixtures/octagonal-core/page.tsx(9,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(1,31): error TS2307: Cannot find module 'next' or its corresponding type declarations.
+src/app/layout.tsx(2,32): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/app/layout.tsx(12,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(13,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(13,23): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/layout.tsx(14,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(14,6): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; }'.
+src/app/page.tsx(16,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/page.tsx(19,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(1,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/app/privacy/page.tsx(5,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(6,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(6,65): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(7,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(7,90): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(8,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(10,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/app/privacy/page.tsx(12,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(2,20): error TS2307: Cannot find module './ArchitectureNode.module.scss' or its corresponding type declarations.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,142): error TS2741: Property 'children' is missing in type '{ className: any; state: "active" | "default"; }' but required in type 'Props'.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,209): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,221): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,228): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,243): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,252): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitectureNode/index.tsx(3,269): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(4,20): error TS2307: Cannot find module './ArchitecturePreviewFoundation.module.scss' or its corresponding type declarations.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,57): error TS2741: Property 'children' is missing in type '{ variant: "architecture"; className: any; }' but required in type 'Props'.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,116): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,125): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,189): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,200): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,207): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,216): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,239): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,244): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,361): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,365): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,459): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,463): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,605): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,609): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,689): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,695): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,869): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,882): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,889): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,894): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,901): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,906): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,914): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,919): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,995): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1012): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1021): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1027): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1036): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1080): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1131): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/architecture-preview/ArchitecturePreviewFoundation/index.tsx(5,1135): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(7,20): error TS2307: Cannot find module './ConfiguratorFoundation.module.scss' or its corresponding type declarations.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,50): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; className: any; visualId: string; }' but required in type 'Props'.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,214): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,243): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,275): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,378): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,405): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,413): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,443): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,452): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,502): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,557): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,562): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,599): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,603): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,612): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,622): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,660): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,669): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,751): error TS2322: Type '{ key: "02" | "01" | "03" | "04" | "05" | "06"; id: string; title: string; description: "Убрать рутину, снизить ошибки и ускорить процесс." | "Диалоги, команды, формы и рабочие сценарии." | "Интерфейс, кабинет или специализированный сервис." | "Интеграции и контролируемый обмен данными." | "Анализ, классификация и п...' is not assignable to type '{ id: string; title: string; description: string; selected?: boolean | undefined; icon?: string | undefined; }'.
+  Property 'key' does not exist on type '{ id: string; title: string; description: string; selected?: boolean | undefined; icon?: string | undefined; }'.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,869): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,875): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,886): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,919): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,972): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,981): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,1039): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,1048): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,1054): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorFoundation/index.tsx(8,1093): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(1,20): error TS2307: Cannot find module './ConfiguratorProgress.module.scss' or its corresponding type declarations.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,47): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,80): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,87): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,92): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,102): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,106): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,155): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,192): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,201): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,207): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,235): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,286): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,295): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,302): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,307): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,318): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,327): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,337): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,345): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,351): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,358): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/ConfiguratorProgress/index.tsx(3,363): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(1,20): error TS2307: Cannot find module './SelectableOptionCard.module.scss' or its corresponding type declarations.
+src/components/configurator/SelectableOptionCard/index.tsx(2,168): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,224): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,302): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,353): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,360): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,388): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,392): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,407): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,416): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,436): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/configurator/SelectableOptionCard/index.tsx(2,444): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/graphics/ConnectorLine/index.tsx(7,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/graphics/ConnectorLine/index.tsx(7,136): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/graphics/ConnectorLine/index.tsx(7,384): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/graphics/HudCorner/index.tsx(2,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/graphics/HudNode/index.tsx(2,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(1,20): error TS2307: Cannot find module './HeroCorePlaceholder.module.scss' or its corresponding type declarations.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,84): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,113): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,142): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,173): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,182): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,189): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,203): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,211): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,217): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,223): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,253): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,267): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,271): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,292): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroCorePlaceholder/index.tsx(3,297): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(5,20): error TS2307: Cannot find module './HeroFoundation.module.scss' or its corresponding type declarations.
+src/components/hero/HeroFoundation/index.tsx(6,41): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,169): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,218): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,223): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,227): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,235): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,242): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,250): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,257): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,265): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,272): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,278): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,308): error TS2741: Property 'children' is missing in type '{}' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/hero/HeroFoundation/index.tsx(6,361): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,400): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,405): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,422): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,429): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,434): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,484): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,491): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,496): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,631): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,635): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,667): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,734): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,741): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,748): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,752): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,818): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,825): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,832): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,836): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,842): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,877): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,904): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,911): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,939): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,946): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,973): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,980): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,986): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,992): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1059): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1065): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1096): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1102): error TS2741: Property 'children' is missing in type '{ priority: 2; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/hero/HeroFoundation/index.tsx(6,1161): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1208): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1212): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1234): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroFoundation/index.tsx(6,1240): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(3,20): error TS2307: Cannot find module './HeroHudLayer.module.scss' or its corresponding type declarations.
+src/components/hero/HeroHudLayer/index.tsx(5,41): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(5,123): error TS2322: Type '{ key: string; className: any; state: "active" | "default"; }' is not assignable to type 'Props'.
+  Property 'key' does not exist on type 'Props'.
+src/components/hero/HeroHudLayer/index.tsx(5,188): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(5,199): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(5,208): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(5,217): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hero/HeroHudLayer/index.tsx(5,328): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/CutCornerPanel/index.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/hud/CutCornerPanel/index.tsx(3,20): error TS2307: Cannot find module './CutCornerPanel.module.scss' or its corresponding type declarations.
+src/components/hud/CutCornerPanel/index.tsx(7,82): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/CutCornerPanel/index.tsx(7,139): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/HudPanel/index.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/hud/HudPanel/index.tsx(3,20): error TS2307: Cannot find module './HudPanel.module.scss' or its corresponding type declarations.
+src/components/hud/MicroLabel/index.tsx(1,32): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/hud/MicroLabel/index.tsx(2,20): error TS2307: Cannot find module './MicroLabel.module.scss' or its corresponding type declarations.
+src/components/hud/MicroLabel/index.tsx(4,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/MicroLabel/index.tsx(4,114): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(1,32): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/hud/NestedFrame/index.tsx(2,20): error TS2307: Cannot find module './NestedFrame.module.scss' or its corresponding type declarations.
+src/components/hud/NestedFrame/index.tsx(4,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(4,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(4,98): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(4,122): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(4,147): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/NestedFrame/index.tsx(4,176): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(2,20): error TS2307: Cannot find module './StatusConsole.module.scss' or its corresponding type declarations.
+src/components/hud/StatusConsole/index.tsx(5,11): error TS2741: Property 'children' is missing in type '{ variant: "console"; className: any; }' but required in type 'Props'.
+src/components/hud/StatusConsole/index.tsx(5,65): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(5,88): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(5,103): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(5,129): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(5,142): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/StatusConsole/index.tsx(5,149): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/hud/TechDivider/index.tsx(1,20): error TS2307: Cannot find module './TechDivider.module.scss' or its corresponding type declarations.
+src/components/hud/TechDivider/index.tsx(2,40): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(2,20): error TS2307: Cannot find module './Header.module.scss' or its corresponding type declarations.
+src/components/layout/Header/index.tsx(6,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(7,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(8,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(8,19): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(8,26): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(8,38): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(8,45): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(9,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(11,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(11,59): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(11,85): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(11,92): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Header/index.tsx(12,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(2,20): error TS2307: Cannot find module './Navigation.module.scss' or its corresponding type declarations.
+src/components/layout/Navigation/index.tsx(6,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(7,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(9,11): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(10,13): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(10,117): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(11,11): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(13,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/Navigation/index.tsx(14,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(1,45): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/layout/SectionFrame/index.tsx(2,20): error TS2307: Cannot find module './SectionFrame.module.scss' or its corresponding type declarations.
+src/components/layout/SectionFrame/index.tsx(18,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(18,65): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(19,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(20,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(21,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(22,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(22,51): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(23,9): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(23,48): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SectionFrame/index.tsx(24,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(1,32): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/layout/SiteFrame/index.tsx(3,20): error TS2307: Cannot find module './SiteFrame.module.scss' or its corresponding type declarations.
+src/components/layout/SiteFrame/index.tsx(7,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(8,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(8,83): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(10,7): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(10,65): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/layout/SiteFrame/index.tsx(11,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(8,20): error TS2307: Cannot find module './ProblemExplorerFoundation.module.scss' or its corresponding type declarations.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,53): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; className: any; }' but required in type 'Props'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,175): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,204): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,209): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,308): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,312): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,387): error TS2322: Type '{ key: "02" | "01" | "03" | "04" | "05" | "06"; number: "02" | "01" | "03" | "04" | "05" | "06"; title: "Автоматизировать ручную работу" | "Запустить Telegram-бота или Mini App" | "Создать сайт или веб-сервис" | "Связать сервисы через API" | "Добавить AI в существующий процесс" | "Собрать внутренний инструмент или C...' is not assignable to type '{ number: string; title: string; description: string; selected?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ number: string; title: string; description: string; selected?: boolean | undefined; }'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,452): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,457): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,463): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,495): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,555): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,636): error TS2322: Type '{ key: "AI-анализ" | "Данные" | "Автоматизация" | "Интеграции" | "Интерфейсы" | "Результат"; label: "AI-анализ" | "Данные" | "Автоматизация" | "Интеграции" | "Интерфейсы" | "Результат"; active: boolean; }' is not assignable to type '{ label: string; active?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ label: string; active?: boolean | undefined; }'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,696): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,702): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,769): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,778): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,785): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,799): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,808): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,827): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,835): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,932): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,939): error TS2741: Property 'children' is missing in type '{ variant: "architecture"; className: any; }' but required in type 'Props'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,999): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1051): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1075): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1080): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1167): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1182): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1193): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1200): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1214): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1223): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1295): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1303): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1310): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1315): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1403): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ProblemExplorerFoundation/index.tsx(9,1418): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(2,20): error TS2307: Cannot find module './ScenarioCard.module.scss' or its corresponding type declarations.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,147): error TS2741: Property 'children' is missing in type '{ as: string; variant: "interactive"; state: "selected" | "default"; className: any; }' but required in type 'Props'.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,248): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,294): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,308): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,315): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,330): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,339): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,359): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,367): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,390): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/ScenarioCard/index.tsx(3,394): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(2,20): error TS2307: Cannot find module './SystemModuleShell.module.scss' or its corresponding type declarations.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,96): error TS2741: Property 'children' is missing in type '{ className: any; state: "active" | "default"; }' but required in type 'Props'.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,165): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,191): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,198): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,213): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,222): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/problem-explorer/SystemModuleShell/index.tsx(3,269): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(2,20): error TS2307: Cannot find module './OctagonalCore.module.scss' or its corresponding type declarations.
+src/components/product-assembler/OctagonalCore/index.tsx(7,10): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,11): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,83): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,133): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,142): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,166): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,199): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,209): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(8,218): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(9,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(9,60): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(9,113): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(10,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(10,65): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(10,168): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(10,264): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(11,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(11,62): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(11,158): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(12,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(12,63): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(12,118): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(12,173): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(13,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(13,55): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(13,110): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(14,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(14,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(14,162): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(14,217): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(15,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(15,57): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(15,112): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,58): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,90): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,123): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,156): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,188): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(16,244): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,51): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,99): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,106): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,156): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,163): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,243): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(17,250): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,5): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,59): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,90): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,123): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,154): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(18,187): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/OctagonalCore/index.tsx(19,3): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(8,20): error TS2307: Cannot find module './ProductAssemblerFoundation.module.scss' or its corresponding type declarations.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,54): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; className: any; }' but required in type 'Props'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,204): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,233): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,262): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,350): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,354): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,386): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,400): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,407): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,421): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,428): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,437): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,444): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,453): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,460): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,466): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,472): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,505): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,591): error TS2322: Type '{ key: "AI-сайты и веб-продукты" | "Telegram-боты и Mini Apps" | "Автоматизации и API" | "CRM и внутренние системы"; title: "AI-сайты и веб-продукты" | "Telegram-боты и Mini Apps" | "Автоматизации и API" | "CRM и внутренние системы"; description: "Интерфейсы с AI-модулями и личными кабинетами." | ... 2 more ... | "С...' is not assignable to type '{ title: string; description: string; active?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; description: string; active?: boolean | undefined; }'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,643): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,869): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,875): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,906): error TS2741: Property 'children' is missing in type '{ className: any; }' but required in type 'Props'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,941): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,998): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1082): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1097): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1104): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1109): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1172): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1192): error TS2741: Property 'children' is missing in type '{ className: any; }' but required in type 'Props'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1232): error TS2741: Property 'children' is missing in type '{ priority: 1; }' but required in type '{ children: ReactNode; priority?: 1 | 2 | 3 | undefined; decorative?: boolean | undefined; }'.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1284): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1307): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1319): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1326): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1336): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1343): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1359): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1365): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1371): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1404): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1427): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1463): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1476): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1511): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1518): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1524): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1556): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1579): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1584): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductAssemblerFoundation/index.tsx(9,1592): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(2,20): error TS2307: Cannot find module './ProductDirectionCard.module.scss' or its corresponding type declarations.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,130): error TS2741: Property 'children' is missing in type '{ variant: "interactive"; state: "selected" | "default"; className: any; }' but required in type 'Props'.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,221): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,265): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,291): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,298): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,313): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,322): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,342): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/product-assembler/ProductDirectionCard/index.tsx(3,350): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(3,20): error TS2307: Cannot find module './ProjectsFoundation.module.scss' or its corresponding type declarations.
+src/components/projects/ProjectsFoundation/index.tsx(4,46): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; }' but required in type 'Props'.
+src/components/projects/ProjectsFoundation/index.tsx(4,128): error TS2741: Property 'children' is missing in type '{ className: any; }' but required in type 'Props'.
+src/components/projects/ProjectsFoundation/index.tsx(4,162): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,188): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,195): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,200): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,242): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,247): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,375): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/projects/ProjectsFoundation/index.tsx(4,379): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(2,20): error TS2307: Cannot find module './ContactFoundation.module.scss' or its corresponding type declarations.
+src/components/sections/ContactFoundation/index.tsx(3,45): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; }' but required in type 'Props'.
+src/components/sections/ContactFoundation/index.tsx(3,154): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,186): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,301): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,305): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,353): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,360): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,367): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/ContactFoundation/index.tsx(3,371): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(1,18): error TS2307: Cannot find module 'next/link' or its corresponding type declarations.
+src/components/sections/TechFooter/index.tsx(2,20): error TS2307: Cannot find module './TechFooter.module.scss' or its corresponding type declarations.
+src/components/sections/TechFooter/index.tsx(3,37): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,115): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,149): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,161): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,168): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,172): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,178): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,226): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,230): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,273): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,295): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,299): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,327): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,373): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,379): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,445): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechFooter/index.tsx(3,453): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(4,20): error TS2307: Cannot find module './TechnologiesFoundation.module.scss' or its corresponding type declarations.
+src/components/sections/TechnologiesFoundation/index.tsx(5,50): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; }' but required in type 'Props'.
+src/components/sections/TechnologiesFoundation/index.tsx(5,160): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,190): error TS2741: Property 'children' is missing in type '{ className: any; }' but required in type 'Props'.
+src/components/sections/TechnologiesFoundation/index.tsx(5,224): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,251): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,256): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,281): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,296): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,303): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,308): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,410): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,426): error TS2741: Property 'children' is missing in type '{ className: any; }' but required in type 'Props'.
+src/components/sections/TechnologiesFoundation/index.tsx(5,460): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,483): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,488): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,511): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,526): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,533): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,538): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,608): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/TechnologiesFoundation/index.tsx(5,623): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(3,20): error TS2307: Cannot find module './WorkflowFoundation.module.scss' or its corresponding type declarations.
+src/components/sections/WorkflowFoundation/index.tsx(4,46): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; }' but required in type 'Props'.
+src/components/sections/WorkflowFoundation/index.tsx(4,138): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,193): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,205): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,240): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,247): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,258): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,267): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,436): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,440): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/components/sections/WorkflowFoundation/index.tsx(4,447): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/tests/e2e/foundation.spec.ts(1,30): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+src/tests/e2e/foundation.spec.ts(5,60): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(11,45): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(21,57): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(29,95): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(40,42): error TS7006: Parameter 'el' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(44,54): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/e2e/foundation.spec.ts(47,84): error TS7006: Parameter 'el' implicitly has an 'any' type.
+src/tests/unit/components.test.tsx(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+src/tests/unit/components.test.tsx(2,38): error TS2307: Cannot find module 'react-dom/server' or its corresponding type declarations.
+src/tests/unit/components.test.tsx(10,40): error TS2741: Property 'children' is missing in type '{ id: string; number: string; eyebrow: string; title: string; }' but required in type 'Props'.
+src/tests/unit/components.test.tsx(10,112): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/tests/unit/components.test.tsx(10,122): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/tests/unit/components.test.tsx(16,40): error TS2741: Property 'children' is missing in type '{ as: string; }' but required in type 'Props'.
+src/tests/unit/components.test.tsx(16,68): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/tests/unit/components.test.tsx(16,76): error TS7026: JSX element implicitly has type 'any' because no interface 'JSX.IntrinsicElements' exists.
+src/tests/unit/token-generator.test.ts(1,38): error TS2307: Cannot find module 'vitest' or its corresponding type declarations.
+src/tests/unit/token-generator.test.ts(2,41): error TS2307: Cannot find module 'node:child_process' or its corresponding type declarations.
+src/tests/unit/token-generator.test.ts(3,16): error TS2307: Cannot find module 'node:fs' or its corresponding type declarations.
+src/tests/unit/token-generator.test.ts(4,16): error TS2307: Cannot find module 'node:os' or its corresponding type declarations.
+src/tests/unit/token-generator.test.ts(5,18): error TS2307: Cannot find module 'node:path' or its corresponding type declarations.
+src/tests/unit/token-generator.test.ts(13,18): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/unit/token-generator.test.ts(13,91): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/unit/token-generator.test.ts(27,30): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/unit/token-generator.test.ts(27,103): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/unit/token-generator.test.ts(34,18): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/unit/token-generator.test.ts(38,15): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/visual/foundation.visual.spec.ts(1,22): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+src/tests/visual/foundation.visual.spec.ts(2,18): error TS2307: Cannot find module 'node:path' or its corresponding type declarations.
+src/tests/visual/foundation.visual.spec.ts(4,47): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/tests/visual/foundation.visual.spec.ts(6,36): error TS2307: Cannot find module '@playwright/test' or its corresponding type declarations.
+src/tests/visual/foundation.visual.spec.ts(10,53): error TS7031: Binding element 'page' implicitly has an 'any' type.
+src/tests/visual/foundation.visual.spec.ts(28,56): error TS7031: Binding element 'page' implicitly has an 'any' type.
+vitest.config.ts(1,30): error TS2307: Cannot find module 'vitest/config' or its corresponding type declarations.
+vitest.config.ts(2,31): error TS2307: Cannot find module 'node:url' or its corresponding type declarations.

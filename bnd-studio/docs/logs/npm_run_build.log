@@ -1,0 +1,14 @@
+
+> bnd-studio-foundation@0.4.0 prebuild
+> npm run tokens:build
+
+
+> bnd-studio-foundation@0.4.0 tokens:build
+> node scripts/generate-tokens.mjs
+
+[tokens] Generated /mnt/data/bnd-studio/src/styles/foundations/_tokens.generated.scss (235 variables).
+
+> bnd-studio-foundation@0.4.0 build
+> next build
+
+sh: 1: next: not found
